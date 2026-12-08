@@ -1,6 +1,6 @@
 {
   "source": "apple_tv_and_tmdb",
-  "source_generated_at": "2026-12-04T11:30:46Z",
+  "source_generated_at": "2026-12-08T08:30:12Z",
   "language": "de-DE",
   "count": 393,
   "matched_count": 393,
@@ -80,11 +80,12 @@
       "genre": "Drama",
       "description": "Es ist 11:14 Uhr am Abend in einer kalifornischen Kleinstadt. Ein Autofahrer fährt einen Passanten an, der plötzlich auftaucht. Als die Polizei eintrifft, nimmt das Unglück seinen Lauf, denn im Streifenwagen sitzen bereits zwei andere Straftäter. Nach fünfzehn Minuten ist der Zuschauer schon relativ verwirrt: Wer sind alle diese Charaktere und warum hat man den Eindruck, dass hinter diesem simplen Anfang noch viel mehr steckt und die Schicksale der Leinwandfiguren auf die abstruseste Art und Weise miteinander verstrickt sind? Wer im Kinosessel durchhält, wird dafür belohnt. Denn an diesem Abend führen fünf verschiedene Wege zur Uhrzeit 11:14, die nacheinander in Zeitsprüngen erzählt werden und immer neue Verbindungen offenbaren. Auch wenn manchmal eine Figur aus einem anderen Handlungsstrang nur am Bildrand in einer einzigen Sequenz auftaucht, erhält man damit eine entscheidende Information über den Hergang des so schicksalsträchtigen Abends.",
       "director": "Greg Marcks",
+      "addedDate": "2021-08-30T05:16:14Z",
       "source_key": "dc2cb8d4e1c6b525b573",
       "library_year": 2013,
       "tmdb_id": 9282,
       "tmdb_url": "https://www.themoviedb.org/movie/9282",
-      "tmdb_checked_at": "2026-11-04T11:38:09Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -144,8 +145,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/j7tPW4DKrwHZJkVZRSQVtZuGUMa.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/72jbXJIXiGdLzrqfbKynVhtnl5b.jpg",
-      "addedDate": "2021-08-30T05:16:14Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/72jbXJIXiGdLzrqfbKynVhtnl5b.jpg"
     },
     {
       "title": "11:14 Elevenfourteen",
@@ -154,11 +154,12 @@
       "genre": "Thriller",
       "description": "Es ist 11:14 Uhr am Abend in einer kalifornischen Kleinstadt. Ein Autofahrer fährt einen Passanten an, der plötzlich auftaucht. Als die Polizei eintrifft, nimmt das Unglück seinen Lauf, denn im Streifenwagen sitzen bereits zwei andere Straftäter. Nach fünfzehn Minuten ist der Zuschauer schon relativ verwirrt: Wer sind alle diese Charaktere und warum hat man den Eindruck, dass hinter diesem simplen Anfang noch viel mehr steckt und die Schicksale der Leinwandfiguren auf die abstruseste Art und Weise miteinander verstrickt sind? Wer im Kinosessel durchhält, wird dafür belohnt. Denn an diesem Abend führen fünf verschiedene Wege zur Uhrzeit 11:14, die nacheinander in Zeitsprüngen erzählt werden und immer neue Verbindungen offenbaren. Auch wenn manchmal eine Figur aus einem anderen Handlungsstrang nur am Bildrand in einer einzigen Sequenz auftaucht, erhält man damit eine entscheidende Information über den Hergang des so schicksalsträchtigen Abends.",
       "director": "Greg Marcks",
+      "addedDate": "2018-04-05T15:26:28Z",
       "source_key": "86ba355701d6ca972b48",
       "library_year": 2011,
       "tmdb_id": 9282,
       "tmdb_url": "https://www.themoviedb.org/movie/9282",
-      "tmdb_checked_at": "2026-11-04T11:38:09Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -218,8 +219,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/j7tPW4DKrwHZJkVZRSQVtZuGUMa.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/72jbXJIXiGdLzrqfbKynVhtnl5b.jpg",
-      "addedDate": "2018-04-05T15:26:28Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/72jbXJIXiGdLzrqfbKynVhtnl5b.jpg"
     },
     {
       "title": "12 Monkeys",
@@ -4957,11 +4957,12 @@
       "genre": "Action & Adventure",
       "description": "Saurons Heer will Minas Tirith angreifen, die in Felsen errichtete Hauptstadt von Gondor. Angesichts der Bedrohlichkeit des feindlichen Heeres wiegt es umso schwerer, dass Gondors König fehlt und nur der schwächliche Truchsess Denethor über das einst mächtige Königreich wacht. Wird Aragorn die Kraft aufbringen, jene Aufgabe zu übernehmen, für die sein Schicksal ihn bestimmt hat? Während Gandalf verzweifelt versucht, die mutlosen Kämpfer von Gondor zu motivieren, sammelt Théoden die Krieger von Rohan, um am Kampf teilzunehmen. Aber obwohl sie tapfer und leidenschaftlich Widerstand leisten, haben die Streitkräfte der Menschen dem überwältigenden Ansturm der feindlichen Legionen gegen das Königreich kaum etwas entgegenzusetzen. Jeder Sieg fordert große Opfer. Trotz der starken Verluste stellen sich die Gefährten der größten Schlacht ihres Lebens - vereint durch ein einziges Ziel: Sauron muss so lange abgelenkt werden, bis Frodo den Ring vernichtet hat...",
       "director": "Peter Jackson",
+      "addedDate": "2018-12-17T22:54:41Z",
       "source_key": "47dcd368421f1005903a",
       "library_year": 2003,
       "tmdb_id": 122,
       "tmdb_url": "https://www.themoviedb.org/movie/122",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -5021,8 +5022,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/uFjlP9U9UOZAzGB25HUtmlEpXbc.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
-      "addedDate": "2018-12-17T22:54:41Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg"
     },
     {
       "title": "Der Herr der Ringe: Die zwei Türme (Special Extended Edition)",
@@ -5734,11 +5734,12 @@
       "genre": "Comedy",
       "description": "Die komplette Besatzung eines Flugzeugs wird durch den Genuss verdorbenen Fischs flugunfähig gemacht. Glücklicherweise ist ein des Fliegens leidlich mächtiger Passagier, der ehemalige und geschockte Vietnam-Pilot Ted, an Bord. Der hat den übel riechenden Fisch verschmäht und versucht, seinen Ängsten und den gut gemeinten, aber falschen Funk-Tipps zum Trotz, das Flugzeug heil zu landen.",
       "director": "Jerry Zucker, David Zucker & Jim Abrahams",
+      "addedDate": "2019-01-07T22:17:47Z",
       "source_key": "53c7ef9dad6069360444",
       "library_year": 1980,
       "tmdb_id": 813,
       "tmdb_url": "https://www.themoviedb.org/movie/813",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -5798,8 +5799,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/h8ly6xf2DUbipJgmzmpBLq4QpAm.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
-      "addedDate": "2019-01-07T22:17:47Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg"
     },
     {
       "title": "Dirty Harry",
@@ -8121,11 +8121,12 @@
       "genre": "Comedy",
       "description": "Als seine Mutter stirbt, kehrt der in New York lebende Schauspieler Andrew Largeman zurück an den Ort seiner Jugend. Zu seinem Vater Gideon hat er ein schwieriges Verhältnis. Da ist er froh, dass er einige alte Schulfreunde wiedertrifft. Kenny ist wider Erwarten Polizist geworden. Mark schlägt sich mit verschiedenen kleinen Jobs durch. Und Jessy hat durch den millionenschweren Verkauf einer Erfindung finanzielle Unabhängigkeit erreicht. Als sich Andrew wegen seiner psychischen Probleme zum örtlichen Arzt begibt, trifft er dort Sam. Er freundet sich mit ihr an. Dabei lässt er sich nicht nur durch seine Freunde und die Umgebung von der Vergangenheit einholen, sondern wagt sich gemeinsam mit Sam auch langsam in Richtung Zukunft.",
       "director": "Unknown",
+      "addedDate": "2020-06-01T06:04:31Z",
       "source_key": "9ecfb4c1ff23eb3ba2a8",
       "library_year": 2011,
       "tmdb_id": 401,
       "tmdb_url": "https://www.themoviedb.org/movie/401",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -8185,8 +8186,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/h3iqYiGS6F3y7GxaS4AT8nFxZ2i.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/2mu6XkJE0B6nK5jeOvXOyWPVmhw.jpg",
-      "addedDate": "2020-06-01T06:04:31Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/2mu6XkJE0B6nK5jeOvXOyWPVmhw.jpg"
     },
     {
       "title": "Gattaca",
@@ -8342,11 +8342,12 @@
       "genre": "Comedy",
       "description": "In Afrika aufgewachsen ist Cady Heron und erhielt bis dato Heimunterricht. Jetzt muss sie erstmals eine öffentliche Schule besuchen, eckt zunächst überall an und freundet sich mit den Aussenseiter-Freaks Jan und Damien an. Die beiden überzeugen Cady, die elitäre Mädchenclique der \"Plastics\" zu infiltrieren und Bericht über deren miese Machenschaften zu erstatten. Doch dann findet Cady Gefallen an ihrer neuen Rolle als cooles Chick.",
       "director": "Mark S. Waters",
+      "addedDate": "2024-04-30T21:02:57Z",
       "source_key": "95cad1d0600e2f7c7fde",
       "library_year": 2004,
       "tmdb_id": 10625,
       "tmdb_url": "https://www.themoviedb.org/movie/10625",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -8405,8 +8406,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/9t5LVPdaWSuUvWgw5UjOgwi4UkL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg",
-      "addedDate": "2024-04-30T21:02:57Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/nP3y0TkR6XniFs9J53qQkg4Bnnk.jpg"
     },
     {
       "title": "Gladiator (Extended Cut)",
@@ -12458,11 +12458,12 @@
       "genre": "Comedy",
       "description": "Der Einkaufsdirektor Heinrich Lohse wird überraschend in den Vorruhestand geschickt. Seiner Familie verkündet er die „freudige“ Botschaft, dass er fortan seine Erfahrungen der Familie und dem Haushalt zugute kommen lassen will. Heinrich versucht sogleich die Lebensmitteleinkäufe der Familie möglichst kostengünstig zu gestalten. Seine Gattin Renate kann dem Rabattvorteil von zwei Paletten Senf für einen Dreipersonen-Haushalt jedoch nicht viel Positives abgewinnen. Weiteres Chaos lässt nicht lange auf sich warten und im Hause Lohse droht ein Rosenkrieg auszubrechen. Und dann naht auch noch der 80. Geburtstag der Schwiegermutter.",
       "director": "Vicco von Bülow",
+      "addedDate": "2019-11-18T21:30:24Z",
       "source_key": "65f07a95653374314d50",
       "library_year": 1991,
       "tmdb_id": 4695,
       "tmdb_url": "https://www.themoviedb.org/movie/4695",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -12520,8 +12521,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/vtJOj6mkZ8kKwDNjUgZmYwEforq.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/770r9zi6lzjDPBcvepyZv83IEeQ.jpg",
-      "addedDate": "2019-11-18T21:30:24Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/770r9zi6lzjDPBcvepyZv83IEeQ.jpg"
     },
     {
       "title": "Loriot: Ödipussi",
@@ -12530,11 +12530,12 @@
       "genre": "Comedy",
       "description": "Der ewige Mamabub Paul Winkelmann lernt auf seine alten Tage noch seine Traumfrau kennen. Die Diplompsychologin Margarethe beschert dem verklemmt-tolpatschigen 56jährigen einen zweiten Frühling. Frau Mutter gefällt das plötzliche Interesse des Sohnes für die Frauen weniger. Schon gar, als \"Pussi\" seine Margarethe tollkühn zur Dienstreise nach Italien einlädt. Die anschließende Familienzusammenführung am Kaffeetisch gerät zum Small-Talk-Fiasko. Trotzdem finden die alternden Turteltäubchen zueinander.",
       "director": "Vicco von Bülow",
+      "addedDate": "2022-09-12T05:42:45Z",
       "source_key": "f516f669b422da2b4ae8",
       "library_year": 1988,
       "tmdb_id": 4645,
       "tmdb_url": "https://www.themoviedb.org/movie/4645",
-      "tmdb_checked_at": "2026-11-04T11:38:09Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -12592,8 +12593,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/akKq4D7XoE7zmNbhRSAeOJgsoL4.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/A9YapTDvV4iBKikYl6V1nBJaoxF.jpg",
-      "addedDate": "2022-09-12T05:42:45Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/A9YapTDvV4iBKikYl6V1nBJaoxF.jpg"
     },
     {
       "title": "Léon, der Profi (Director's Cut)",
@@ -12973,11 +12973,12 @@
       "genre": "Drama",
       "description": "Der alternde Don Michael Corleone möchte den Familienbetrieb legalisieren und sich langsam aus dem Geschäft zurückziehen. Während er sich als Förderer der katholischen Kirche versucht, macht ihm vor allem ein Mensch zu schaffen: Vincent Mancini, Michaels zukünftiger Schwiegersohn und potentieller Nachfolger. Dieser schmiedet nämlich ganz andere Pläne.",
       "director": "Francis Ford Coppola",
+      "addedDate": "2023-11-21T12:00:59Z",
       "source_key": "19cb62d49557b0232ea1",
       "library_year": 2020,
       "tmdb_id": 242,
       "tmdb_url": "https://www.themoviedb.org/movie/242",
-      "tmdb_checked_at": "2026-11-04T11:38:09Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -13037,8 +13038,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/iVjSuqHFFOqCFM4rdhUyysYWnnj.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/zNnjHLDtV8Ti3aworltaeaLMov4.jpg",
-      "addedDate": "2023-11-21T12:00:59Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/zNnjHLDtV8Ti3aworltaeaLMov4.jpg"
     },
     {
       "title": "Mars Attacks!",
@@ -13196,11 +13196,12 @@
       "genre": "Sci-Fi & Fantasy",
       "description": "Der Hacker Neo wird übers Internet von einer geheimnisvollen Untergrund-Organisation kontaktiert. Der Kopf der Gruppe – der gesuchte Terrorist Morpheus – weiht ihn in ein entsetzliches Geheimnis ein: Die Realität, wie wir sie erleben, ist nur eine Scheinwelt. In Wahrheit werden die Menschen längst von einer unheimlichen virtuellen Macht beherrscht – der „Matrix“, deren Agenten Neo bereits im Visier haben …",
       "director": "Andy Wachowski & Larry Wachowski",
+      "addedDate": "2017-11-20T20:52:09Z",
       "source_key": "1fc47f957a9f4b473af7",
       "library_year": 1999,
       "tmdb_id": 603,
       "tmdb_url": "https://www.themoviedb.org/movie/603",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -13260,8 +13261,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/iVmDLujHcV1zaMnaahKWn4TcCS6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
-      "addedDate": "2017-11-20T20:52:09Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg"
     },
     {
       "title": "Meine Braut, ihr Vater und ich",
@@ -14669,11 +14669,12 @@
       "genre": "Horror",
       "description": "Praktisch über Nacht hält der blanke Horror Einzug in das Leben der jungen Nancy Thompson. Eines Nachts wird der hübsche Vorstadt-Teenager von einem erschreckend realen Alptraum heimgesucht: Ein narbengesichtiger Fremder mit Rasiermessern statt Fingern jagt sie durch den Heizungskeller, um sie zu massakrieren. Schreiend und schweißgebadet wacht Nancy auf und muss feststellen, dass ihr Nachthemd zerschlitzt ist! Ihre Eltern zeigen wenig Verständnis für die Schlafparanoia der Heranwachsenden, doch...",
       "director": "Wes Craven",
+      "addedDate": "2019-06-01T06:36:54Z",
       "source_key": "d645fe3d37150f364967",
       "library_year": 1985,
       "tmdb_id": 377,
       "tmdb_url": "https://www.themoviedb.org/movie/377",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -14730,9 +14731,8 @@
           "character": "Teacher"
         }
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/nQIhO6n3xmdC9k6wjtbFaTlKPeG.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/nzSjTiecdosBfwMGAdpt9CxltCI.jpg",
-      "addedDate": "2019-06-01T06:36:54Z"
+      "poster_url": "https://image.tmdb.org/t/p/w500/qBqF9xtmIyy1raiP71ZiAEWfAsF.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/nzSjTiecdosBfwMGAdpt9CxltCI.jpg"
     },
     {
       "title": "Nosferatu",
@@ -18052,11 +18052,12 @@
       "genre": "Action & Adventure",
       "description": "Sherlock Holmes und sein Partner Dr. Watson haben es geschafft, einen der kaltblütigsten Mörder des 19. Jahrhunderts festzunehmen. Lord Blackwood hat zahlreiche Menschen auf dem Gewissen und muss dafür nun selber am Galgen baumeln. Dies scheint ihm jedoch wenig auszumachen, denn er beherrscht die Kunst der schwarzen Magie und verspricht Holmes, dass er auch nach seinem Tod noch weitere Menschen ermorden wird. Holmes hält nicht viel von dieser Drohung, doch als plötzlich die Morde wieder losgehen, beschließt er, die Leiche Lord Blackwoods zu exhumieren. Dabei stellt sich erschreckenderweise heraus, dass jemand anderes in dessen Sarg liegt. Nun sind also wieder Holmes und Watson gefragt und müssen dem mysteriösen Treiben ein Ende setzen...",
       "director": "Unknown",
+      "addedDate": "2020-10-05T18:17:11Z",
       "source_key": "7ec0cb8126d1a8f2d6f6",
       "library_year": 2009,
       "tmdb_id": 10528,
       "tmdb_url": "https://www.themoviedb.org/movie/10528",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -18116,8 +18117,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/e9kRhrDgboGcC5CIyXNtds4fLU0.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/85g84VtSf9tu1A9JqqruXEHspb7.jpg",
-      "addedDate": "2020-10-05T18:17:11Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/85g84VtSf9tu1A9JqqruXEHspb7.jpg"
     },
     {
       "title": "Sherlock Holmes: A Game of Shadows",
@@ -18277,11 +18277,12 @@
       "genre": "Kids & Family",
       "description": "Die frisch verheirateten Shrek und Prinzessin Fiona werden in Fionas Königreich \"Weit weit weg\" eingeladen, um die Hochzeit von Fionas Eltern segnen zu lassen - was Shrek für keine gute Idee hält, und er hat Recht damit: Die Eltern sind von der Verwandlung ihrer Tochter in eine Ogerin entsetzt, eine Gute Fee möchte ihren Sohn Prinz Charming mit Fiona verkuppeln und ein Killerkater wird damit beauftragt, Shrek beiseite zu schaffen.",
       "director": "Kelly Asbury, Conrad Vernon & Andrew Adamson",
+      "addedDate": "2023-04-03T21:00:28Z",
       "source_key": "4b3e39cfd0f9852c6613",
       "library_year": 2004,
       "tmdb_id": 809,
       "tmdb_url": "https://www.themoviedb.org/movie/809",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -18344,9 +18345,8 @@
           "character": "Wolf (voice)"
         }
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/uygoHVaXQvB6BYJfca4KDkb9jmM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8ohobj5lAIbl5XWw11FywS3IRrS.jpg",
-      "addedDate": "2023-04-03T21:00:28Z"
+      "poster_url": "https://image.tmdb.org/t/p/w500/fMriXoADEfCVJw7HTpcIiMOmWhL.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/b33E34IywGC4NWYY3G1ck7uehNF.jpg"
     },
     {
       "title": "Sicario",
@@ -20579,11 +20579,12 @@
       "genre": "Sci-Fi & Fantasy",
       "description": "Captain Jean-Luc Picard bekommt den diplomatischen Auftrag, mit den Romulanern Frieden zu schließen. Doch auf dem fremden Planeten angekommen sieht er sich mit seinem bösen, um 30 Jahre jüngeren Klon Shinzon konfrontiert, der sich vom Arbeitssklaven zum Anführer des Kriegervolks emporgeschwungen hat. Shinzon benötigt zum Überleben eine Gen-Transplantation von Picard, ehe er mit einer Waffe von gigantischer Zerstörungskraft daran gehen kann, alles Leben auf der Erde zu vernichten und die Föderation zu zerstören.",
       "director": "Unknown",
+      "addedDate": "2019-03-06T19:25:03Z",
       "source_key": "7ca06023857f4107d4ab",
       "library_year": 2002,
       "tmdb_id": 201,
       "tmdb_url": "https://www.themoviedb.org/movie/201",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -20644,8 +20645,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/jpvySyrGdnQfnKgw1sY9cgPTJuf.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/6z9w8eidKWDDXwZNSVNaRolAYEP.jpg",
-      "addedDate": "2019-03-06T19:25:03Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/6z9w8eidKWDDXwZNSVNaRolAYEP.jpg"
     },
     {
       "title": "Star Wars: Angriff der Klonkrieger",
@@ -27869,11 +27869,12 @@
       "genre": "Kids & Family",
       "description": "Wall·E ist ein kleiner Haushaltsroboter, der klaglos seinen Dienst verrichtet und Müll zusammenpresst, um ihn zu Wolkenkratzern aufzustapeln. Denn der kleine rostige Kasten macht seinen Job seit nunmehr 700 Jahren! Damals verließen alle Menschen die völlig zugemüllte Erde. Nun ist Wall·E der letzte seiner Art auf einem toten Planeten. Bis Androidin Eve als Lichtgestalt vom Himmel herunterschwebt.",
       "director": "Andrew Stanton",
+      "addedDate": "2020-06-22T05:56:59Z",
       "source_key": "e15533635cf10920e83f",
       "library_year": 2008,
       "tmdb_id": 10681,
       "tmdb_url": "https://www.themoviedb.org/movie/10681",
-      "tmdb_checked_at": "2026-11-04T11:32:57Z",
+      "tmdb_checked_at": "2026-12-08T08:30:24Z",
       "match": {
         "status": "matched",
         "method": "manual_override",
@@ -27933,8 +27934,7 @@
         }
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/TPClTvyD4a8DGz7sD8si6x7QqB.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
-      "addedDate": "2020-06-22T05:56:59Z"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg"
     },
     {
       "title": "War of the Worlds (2005)",
