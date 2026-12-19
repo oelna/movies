@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:30:46Z",
+  "generated_at": "2026-12-19T11:30:48Z",
   "source": "applescript",
   "count": 393,
   "movies": [
@@ -1597,7 +1597,7 @@
       "addedDate": "2023-10-20T09:12:36Z"
     },
     {
-      "title": "Mad Max 4: Fury Road",
+      "title": "Mad Max: Fury Road",
       "store_id": null,
       "year": 2015,
       "genre": "Action & Adventure",
@@ -3337,9 +3337,9 @@
       "title": "Troy",
       "store_id": null,
       "year": 2004,
-      "genre": "Action & Adventure",
-      "description": "Brad Pitt stars in an epic tale of passion, heroism, betrayal and war that has been passed from generation to generation since the dawn of civilization--the story of the battle for Troy.  A thousand years before the time of Christ, Trojan prince Paris (Or",
-      "director": "Wolfgang Petersen",
+      "genre": "Romance",
+      "description": "A thousand years before the time of Christ, Trojan prince Paris abducts the legendary Greek beauty",
+      "director": "Gert Fröbe",
       "addedDate": "2019-12-01T18:42:44Z"
     },
     {
