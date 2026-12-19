@@ -1,10 +1,10 @@
 {
   "source": "apple_tv_and_tmdb",
-  "source_generated_at": "2026-12-18T11:30:46Z",
+  "source_generated_at": "2026-12-19T11:30:48Z",
   "language": "de-DE",
   "count": 393,
-  "matched_count": 393,
-  "review_count": 0,
+  "matched_count": 392,
+  "review_count": 1,
   "movies": [
     {
       "title": "10 Cloverfield Lane",
@@ -12893,21 +12893,21 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg"
     },
     {
-      "title": "Mad Max 4: Fury Road",
+      "title": "Mad Max: Fury Road",
       "store_id": null,
       "year": 2015,
       "genre": "Action & Adventure",
       "description": "Bei seinen Reisen durch die postapokalyptische Ödnis der Zukunft wird Max von den Schergen des Warlords Immortan Joe gefangen genommen und als lebende Blutkonserve für den schwerkranken Krieger Nux verwendet. Als Imperator Furiosa, eine wichtige Handlangerin Joes, den Herrscher hintergeht, indem sie seine fünf Frauen befreit und während einer Handelsmission mit ihnen an Bord ihres Kriegslasters flieht, ruft der Warlord sein Heer zur Verfolgung auf. Zu den Kriegern gehört auch Nux, der Max zur Blutversorgung an seinen Wagen schnallt. Doch während des ersten Gefechts zwischen Joes Leuten und Furiosa kann sich Max befreien und bildet von da eine Zweckgemeinschaft mit Furiosa und den Frauen, während sie weiter unerbittlich von den Truppen Joes gejagt werden …",
       "director": "George Miller",
       "addedDate": "2019-05-22T07:26:15Z",
-      "source_key": "158c80a542d476ea02ee",
+      "source_key": "9e0618031ec6b4557cf9",
       "library_year": 2015,
       "tmdb_id": 76341,
       "tmdb_url": "https://www.themoviedb.org/movie/76341",
-      "tmdb_checked_at": "2026-12-04T11:30:59Z",
+      "tmdb_checked_at": "2026-12-19T11:31:01Z",
       "match": {
         "status": "matched",
-        "method": "existing_id",
+        "method": "title_year_director",
         "override_id": null
       },
       "original_title": "Mad Max: Fury Road",
@@ -27132,74 +27132,82 @@
       "title": "Troy",
       "store_id": null,
       "year": 2004,
-      "genre": "Action & Adventure",
-      "description": "Paris, der schwer verliebte Prinz von Troja, verschleppt die spartanische Königsgemahlin Helena in seine Heimat. Der spartanische König Menelaos kann diese Beleidigung nicht hinnehmen. Unter der Leitung seines Bruders Agamemnon, dem mächtigen König von Mykene, schließen sich weitere griechische Könige zusammen, um Troja zu vernichten, darunter auch der berühmteste Krieger Achilles. Das Hauptmotiv von Agamemnon ist nicht die Ehre seines Bruders wiederherzustellen, sondern seine Habgier: der Fall von Troja würde für ihn einen großen Sieg bedeuten und die Vorherrschaft seines bereits riesigen Reiches sichern. Unter der Führung des gewaltigen Prinz Hektor halten aber Trojas Mauern besser stand als von den Griechen geplant…",
-      "director": "Wolfgang Petersen",
+      "genre": "Romance",
+      "description": "A thousand years before the time of Christ, Trojan prince Paris abducts the legendary Greek beauty",
+      "director": "Gert Fröbe",
       "addedDate": "2019-12-01T18:42:44Z",
-      "source_key": "83a210dd660460ccd873",
+      "source_key": "790e8c22fc3c02c23663",
       "library_year": 2004,
-      "tmdb_id": 652,
-      "tmdb_url": "https://www.themoviedb.org/movie/652",
-      "tmdb_checked_at": "2026-12-04T11:30:59Z",
+      "tmdb_id": null,
+      "tmdb_url": null,
+      "tmdb_checked_at": "2026-12-19T11:31:01Z",
       "match": {
-        "status": "matched",
-        "method": "existing_id",
+        "status": "unmatched",
+        "method": "no_safe_match",
         "override_id": null
       },
-      "original_title": "Troy",
-      "release_date": "2004-05-13",
-      "runtime_minutes": 163,
       "genres": [
-        "Action",
-        "Abenteuer"
+        "Romance"
       ],
       "directors": [
-        "Wolfgang Petersen"
+        "Gert Fröbe"
       ],
-      "cast": [
+      "cast": [],
+      "review_candidates": [
         {
-          "name": "Brad Pitt",
-          "character": "Achilles"
+          "tmdb_id": 652,
+          "title": "Troja",
+          "year": 2004,
+          "directors": [
+            "Wolfgang Petersen"
+          ],
+          "title_agrees": true,
+          "year_gap": 0,
+          "director_agrees": false
         },
         {
-          "name": "Orlando Bloom",
-          "character": "Paris"
+          "tmdb_id": 858844,
+          "title": "Troy",
+          "year": 2015,
+          "directors": [
+            "Yang Xiao"
+          ],
+          "title_agrees": true,
+          "year_gap": 11,
+          "director_agrees": false
         },
         {
-          "name": "Eric Bana",
-          "character": "Hector"
+          "tmdb_id": 967252,
+          "title": "Troy",
+          "year": 2022,
+          "directors": [
+            "Mike Donahue"
+          ],
+          "title_agrees": true,
+          "year_gap": 18,
+          "director_agrees": false
         },
         {
-          "name": "Brian Cox",
-          "character": "Agamemnon"
+          "tmdb_id": 1079317,
+          "title": "Troy",
+          "year": null,
+          "directors": [],
+          "title_agrees": true,
+          "year_gap": null,
+          "director_agrees": false
         },
         {
-          "name": "Sean Bean",
-          "character": "Odysseus"
-        },
-        {
-          "name": "Brendan Gleeson",
-          "character": "Menelaus"
-        },
-        {
-          "name": "Diane Kruger",
-          "character": "Helen"
-        },
-        {
-          "name": "Peter O'Toole",
-          "character": "Priam"
-        },
-        {
-          "name": "Rose Byrne",
-          "character": "Briseis"
-        },
-        {
-          "name": "Saffron Burrows",
-          "character": "Andromache"
+          "tmdb_id": 1126231,
+          "title": "تروا",
+          "year": 2021,
+          "directors": [
+            "Mohammad Alizadeh Fard"
+          ],
+          "title_agrees": true,
+          "year_gap": 17,
+          "director_agrees": false
         }
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/3Mt64xsMF88cRz08ysJLLV2Qhws.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg"
+      ]
     },
     {
       "title": "True Lies - Wahre Lügen",

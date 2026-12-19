@@ -1,5 +1,68 @@
 {
-  "source_generated_at": "2026-12-18T11:30:46Z",
-  "count": 0,
-  "review": []
+  "source_generated_at": "2026-12-19T11:30:48Z",
+  "count": 1,
+  "review": [
+    {
+      "source_key": "790e8c22fc3c02c23663",
+      "title": "Troy",
+      "library_year": 2004,
+      "director": "Gert Fröbe",
+      "reason": "no_safe_match",
+      "candidates": [
+        {
+          "tmdb_id": 652,
+          "title": "Troja",
+          "year": 2004,
+          "directors": [
+            "Wolfgang Petersen"
+          ],
+          "title_agrees": true,
+          "year_gap": 0,
+          "director_agrees": false
+        },
+        {
+          "tmdb_id": 858844,
+          "title": "Troy",
+          "year": 2015,
+          "directors": [
+            "Yang Xiao"
+          ],
+          "title_agrees": true,
+          "year_gap": 11,
+          "director_agrees": false
+        },
+        {
+          "tmdb_id": 967252,
+          "title": "Troy",
+          "year": 2022,
+          "directors": [
+            "Mike Donahue"
+          ],
+          "title_agrees": true,
+          "year_gap": 18,
+          "director_agrees": false
+        },
+        {
+          "tmdb_id": 1079317,
+          "title": "Troy",
+          "year": null,
+          "directors": [],
+          "title_agrees": true,
+          "year_gap": null,
+          "director_agrees": false
+        },
+        {
+          "tmdb_id": 1126231,
+          "title": "تروا",
+          "year": 2021,
+          "directors": [
+            "Mohammad Alizadeh Fard"
+          ],
+          "title_agrees": true,
+          "year_gap": 17,
+          "director_agrees": false
+        }
+      ]
+    }
+  ]
 }
