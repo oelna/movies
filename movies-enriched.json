@@ -1,9 +1,9 @@
 {
   "source": "apple_tv_and_tmdb",
-  "source_generated_at": "2026-12-19T11:30:48Z",
+  "source_generated_at": "2026-12-20T11:30:47Z",
   "language": "de-DE",
-  "count": 393,
-  "matched_count": 392,
+  "count": 398,
+  "matched_count": 397,
   "review_count": 1,
   "movies": [
     {
@@ -873,6 +873,80 @@
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/m6OdNzxFMU4CCZIFThzLP8Hj00L.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg"
+    },
+    {
+      "title": "Abyss - Abgrund des Todes (Special Edition)",
+      "store_id": null,
+      "year": 1989,
+      "genre": "Sci-Fi & Fantasy",
+      "description": "Ein nukleares Unterseeboot der US-Navy wird in 600 Meter Tiefe auf geheimnisvolle Weise außer Gefecht gesetzt. Die Besatzung einer Unterwasser-Ölbohrstation und ein Expertenteam der Navy starten eine gefährliche Rettungsaktion. Was als eine Routinemission beginnt, entpuppt sich jedoch als eine Odyssee in eine Welt voller Abenteuer und Geheimnisse. Bud, der Chef der Unterwasserstation, trifft in den Untiefen der Cayman-Spalte auf eine außerirdische Macht, die unsere Welt für immer verändern kann ...",
+      "director": "James Cameron",
+      "addedDate": "2026-12-18T22:14:33Z",
+      "source_key": "65973ffb91572297e6bc",
+      "library_year": 1989,
+      "tmdb_id": 2756,
+      "tmdb_url": "https://www.themoviedb.org/movie/2756",
+      "tmdb_checked_at": "2026-12-20T11:31:03Z",
+      "match": {
+        "status": "matched",
+        "method": "alternate_title_year_director",
+        "override_id": null
+      },
+      "original_title": "The Abyss",
+      "release_date": "1989-08-09",
+      "runtime_minutes": 164,
+      "genres": [
+        "Abenteuer",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "directors": [
+        "James Cameron"
+      ],
+      "cast": [
+        {
+          "name": "Ed Harris",
+          "character": "Virgil 'Bud' Brigman"
+        },
+        {
+          "name": "Mary Elizabeth Mastrantonio",
+          "character": "Lindsey Brigman"
+        },
+        {
+          "name": "Michael Biehn",
+          "character": "Lieutenant Hiram Coffey"
+        },
+        {
+          "name": "Leo Burmester",
+          "character": "Catton ‘Catfish’ De Vries"
+        },
+        {
+          "name": "Todd Graff",
+          "character": "Alan 'Hippy' Carnes"
+        },
+        {
+          "name": "John Bedford Lloyd",
+          "character": "Jammer Willis"
+        },
+        {
+          "name": "Kimberly Scott",
+          "character": "Lisa 'One Night' Standing"
+        },
+        {
+          "name": "Chris Elliott",
+          "character": "Bendix"
+        },
+        {
+          "name": "J.C. Quinn",
+          "character": "Arliss 'Sonny' Dawson"
+        },
+        {
+          "name": "Pierce Oliver Brewer, Jr.",
+          "character": "Lew Finler"
+        }
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/4QMAmVrTm85kMhnKd7V6PpvS1O9.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/xLzkWj2C6zCWyFT8Z7tKKtfrwcR.jpg"
     },
     {
       "title": "Ace Ventura: Pet Detective",
@@ -2606,6 +2680,80 @@
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/lJGZlz0lGzd8nuplkkiLXG9yCbr.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+    },
+    {
+      "title": "Backrooms (Extended Version)",
+      "store_id": null,
+      "year": 2026,
+      "genre": "Horror",
+      "description": "Kahle, verschachtelte Büroflure, endlose beige-gelbe Wände, ein unaufhörliches, unerträglich lautes Surren von Leuchtstoffröhren: Die „Backrooms“ beschreiben eine neue Art von Albtraum, eine menschenleere Parallelwelt sich wiederholender, fensterloser Stockwerke, die unsere Realität auf den ersten Blick spiegelt und sich ihr doch mit jedem Schritt weiter entzieht. Verstörend verlassen wirken die labyrinthischen Räume, doch allein ist man dort nicht...",
+      "director": "Kane Parsons",
+      "addedDate": "2026-12-19T22:40:05Z",
+      "source_key": "3adb594465fbdf0f5ac3",
+      "library_year": 2026,
+      "tmdb_id": 1083381,
+      "tmdb_url": "https://www.themoviedb.org/movie/1083381",
+      "tmdb_checked_at": "2026-12-20T11:31:03Z",
+      "match": {
+        "status": "matched",
+        "method": "title_year_director",
+        "override_id": null
+      },
+      "original_title": "Backrooms",
+      "release_date": "2026-05-27",
+      "runtime_minutes": 111,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "directors": [
+        "Kane Parsons"
+      ],
+      "cast": [
+        {
+          "name": "Chiwetel Ejiofor",
+          "character": "Clark"
+        },
+        {
+          "name": "Renate Reinsve",
+          "character": "Mary"
+        },
+        {
+          "name": "Finn Bennett",
+          "character": "Bobby"
+        },
+        {
+          "name": "Lukita Maxwell",
+          "character": "Kat"
+        },
+        {
+          "name": "Mark Duplass",
+          "character": "Phil"
+        },
+        {
+          "name": "Avan Jogia",
+          "character": "Naren Warne"
+        },
+        {
+          "name": "Robert Bobroczkyi",
+          "character": "Pirate Clark"
+        },
+        {
+          "name": "Ember Ambrose",
+          "character": "Young Mary"
+        },
+        {
+          "name": "Krista Kosonen",
+          "character": "Nora"
+        },
+        {
+          "name": "Philip Granger",
+          "character": "Meterman"
+        }
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/nsp6DZb0Z2CAHcaRTsw2kwsN6ul.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg"
     },
     {
       "title": "Bad Boys",
@@ -12596,6 +12744,80 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/A9YapTDvV4iBKikYl6V1nBJaoxF.jpg"
     },
     {
+      "title": "Lost Highway",
+      "store_id": null,
+      "year": 1997,
+      "genre": "Drama",
+      "description": "Jazzmusiker Fred Madison findet vor seiner Haustür ein Video. Darauf ist eine Aufnahme des eigenen Hauses zu sehen. Als er am nächsten Tag eine weitere Aufnahme findet, die ihn und seine Frau Renée schlafend zeigt, schaltet Fred die Polizei ein. Auf einer Party trifft Fred auf einen mysteriösen Mann, der ihm sagt, er sei gerade in dem Moment, in dem er mit ihm spricht, in seinem Haus.  Fred Madison soll seine Frau brutal ermordet haben und landet dafür in der Todeszelle. Eines Morgens sitzt dort jedoch nicht mehr Fred, sondern der unbescholtene Mechaniker Pete ...",
+      "director": "David Lynch",
+      "addedDate": "2026-12-18T22:17:23Z",
+      "source_key": "380121c9d134e9291f5c",
+      "library_year": 1997,
+      "tmdb_id": 638,
+      "tmdb_url": "https://www.themoviedb.org/movie/638",
+      "tmdb_checked_at": "2026-12-20T11:31:03Z",
+      "match": {
+        "status": "matched",
+        "method": "title_year_director",
+        "override_id": null
+      },
+      "original_title": "Lost Highway",
+      "release_date": "1997-01-15",
+      "runtime_minutes": 134,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "directors": [
+        "David Lynch"
+      ],
+      "cast": [
+        {
+          "name": "Patricia Arquette",
+          "character": "Renee Madison / Alice Wakefield"
+        },
+        {
+          "name": "Bill Pullman",
+          "character": "Fred Madison"
+        },
+        {
+          "name": "Balthazar Getty",
+          "character": "Pete Dayton"
+        },
+        {
+          "name": "Robert Blake",
+          "character": "Mystery Man"
+        },
+        {
+          "name": "Robert Loggia",
+          "character": "Mr. Eddy / Dick Laurent"
+        },
+        {
+          "name": "Michael Massee",
+          "character": "Andy"
+        },
+        {
+          "name": "Natasha Gregson Wagner",
+          "character": "Sheila"
+        },
+        {
+          "name": "Richard Pryor",
+          "character": "Arnie"
+        },
+        {
+          "name": "Gary Busey",
+          "character": "Bill Dayton"
+        },
+        {
+          "name": "Lucy Butler",
+          "character": "Candace Dayton"
+        }
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/tJU274qzogcoXhZWTH4TcSFwBs5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/hGnJhGSeyWlerHcLNnD06sbX5wU.jpg"
+    },
+    {
       "title": "Léon, der Profi (Director's Cut)",
       "store_id": null,
       "year": 1994,
@@ -17602,6 +17824,78 @@
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/ylWzfTbFqZBfZf58KAtw8Ibwsue.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/1uRkvEDPvZUIGtGnJz895ajvb7Y.jpg"
+    },
+    {
+      "title": "Requiem for a Dream",
+      "store_id": null,
+      "year": 2000,
+      "genre": "Drama",
+      "description": "Eine Schar von Verlierern: Harry ist ein kleiner Dealer in Brooklyn, immer auf der Suche nach dem nächsten Schuß und voller Hoffnung auf das große Geld. Er und sein Freund Tyrone strecken Heroin und sind auf dem Weg nach Florida, um es dort an den Mann zu bringen. Harrys Freundin Marion bleibt in New York. Sie ist schön, aus gutem Haus - und ebenfalls hoffnungslos süchtig. Mit dem Dealer Big Tim tauscht sie Sex gegen Dope. Harrys Mutter hingegen scheint einen Treffer gelandet zu haben: Sie ist als Kandidatin für ihre Lieblings-TV-Show eingeladen. Bis zu ihrem Auftritt möchte sie mit Hilfe von Appetitzüglern abnehmen. Doch durch ihren Pillenkonsum verliert sie völlig den Kontakt zur Realität ...",
+      "director": "Darren Aronofsky",
+      "addedDate": "2026-12-18T22:15:45Z",
+      "source_key": "4ce1ff38859c4157c007",
+      "library_year": 2000,
+      "tmdb_id": 641,
+      "tmdb_url": "https://www.themoviedb.org/movie/641",
+      "tmdb_checked_at": "2026-12-20T11:31:03Z",
+      "match": {
+        "status": "matched",
+        "method": "title_year_director",
+        "override_id": null
+      },
+      "original_title": "Requiem for a Dream",
+      "release_date": "2000-10-06",
+      "runtime_minutes": 102,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Darren Aronofsky"
+      ],
+      "cast": [
+        {
+          "name": "Ellen Burstyn",
+          "character": "Sara Goldfarb"
+        },
+        {
+          "name": "Jared Leto",
+          "character": "Harry Goldfarb"
+        },
+        {
+          "name": "Jennifer Connelly",
+          "character": "Marion Silver"
+        },
+        {
+          "name": "Marlon Wayans",
+          "character": "Tyrone C. Love"
+        },
+        {
+          "name": "Christopher McDonald",
+          "character": "Tappy Tibbons"
+        },
+        {
+          "name": "Louise Lasser",
+          "character": "Ada"
+        },
+        {
+          "name": "Marcia Jean Kurtz",
+          "character": "Rae"
+        },
+        {
+          "name": "Janet Sarno",
+          "character": "Mrs. Pearlman"
+        },
+        {
+          "name": "Suzanne Shepherd",
+          "character": "Mrs. Scarlini"
+        },
+        {
+          "name": "Joanne Gordon",
+          "character": "Mrs. Ovadia"
+        }
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/a1BrBoErndBAYEZZEJaotIJ6CE1.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7tZt3PA948fvSTFx0699YF44Tdt.jpg"
     },
     {
       "title": "Robocop",
@@ -26759,6 +27053,79 @@
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/7a3za75dP6UPviHXNKIxzZNEwyx.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5o88bbqcV5STn56jqOeovaaWbAE.jpg"
+    },
+    {
+      "title": "Titanic",
+      "store_id": null,
+      "year": 1997,
+      "genre": "Drama",
+      "description": "Atlantischer Ozean, 1912: Auf der Jungfernfahrt der Titanic trifft der mittellose Maler Jack Dawson auf die schöne, aber unglückliche Erste-Klasse-Passagierin Rose DeWitt Bukater. Rose reist gemeinsam mit ihrer Mutter und ihrem versnobten Verlobten Cal, den sie aus finanziellen Gründen heiraten soll, aber nicht liebt. Als Jack beobachtet, wie Rose über die Reling klettert, um sich ins Meer zu stürzen, und ihren sicheren Tod abwenden kann, beginnt für beide eine Liebesgeschichte über Klassengrenzen hinweg. Gemeinsam mit Jack entdeckt Rose das ausgelassene Leben der einfachen Passagiere unter Deck der Titanic und das wahre Wesen der Liebe. Währenddessen steuert die als unsinkbar geltende Titanic geradewegs auf einen Eisberg zu.",
+      "director": "James Cameron",
+      "addedDate": "2026-12-18T22:17:53Z",
+      "source_key": "7649aa6e107876a0260e",
+      "library_year": 1998,
+      "tmdb_id": 597,
+      "tmdb_url": "https://www.themoviedb.org/movie/597",
+      "tmdb_checked_at": "2026-12-20T11:31:03Z",
+      "match": {
+        "status": "matched",
+        "method": "title_year_director",
+        "override_id": null
+      },
+      "original_title": "Titanic",
+      "release_date": "1997-12-18",
+      "runtime_minutes": 194,
+      "genres": [
+        "Drama",
+        "Liebesfilm"
+      ],
+      "directors": [
+        "James Cameron"
+      ],
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "character": "Jack Dawson"
+        },
+        {
+          "name": "Kate Winslet",
+          "character": "Rose DeWitt Bukater"
+        },
+        {
+          "name": "Billy Zane",
+          "character": "Cal Hockley"
+        },
+        {
+          "name": "Kathy Bates",
+          "character": "Molly Brown"
+        },
+        {
+          "name": "Frances Fisher",
+          "character": "Ruth DeWitt Bukater"
+        },
+        {
+          "name": "Gloria Stuart",
+          "character": "Old Rose"
+        },
+        {
+          "name": "Bill Paxton",
+          "character": "Brock Lovett"
+        },
+        {
+          "name": "Bernard Hill",
+          "character": "Captain Smith"
+        },
+        {
+          "name": "David Warner",
+          "character": "Spicer Lovejoy"
+        },
+        {
+          "name": "Victor Garber",
+          "character": "Thomas Andrews"
+        }
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/MlnPG3oxhfmuiDwcoeElQWui9m.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/sCzcYW9h55WcesOqA12cgEr9Exw.jpg"
     },
     {
       "title": "Tomb Raider - Lara Croft",
