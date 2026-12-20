@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T11:30:48Z",
+  "generated_at": "2026-12-20T11:30:47Z",
   "source": "applescript",
-  "count": 393,
+  "count": 398,
   "movies": [
     {
       "title": "10 Cloverfield Lane",
@@ -112,6 +112,15 @@
       "addedDate": "2019-08-28T05:51:58Z"
     },
     {
+      "title": "Abyss - Abgrund des Todes (Special Edition)",
+      "store_id": null,
+      "year": 1989,
+      "genre": "Sci-Fi & Fantasy",
+      "description": "Als ein nukleares Unterseeboot der US-Navy an einem entlegenen Ort auf den Meeresgrund sinkt, starten die Besatzung einer Unterwasser-Ölbohrstation und ein Expertenteam der Navy einen Rettungsversuch. Als durch einen Hurrikan der Kontakt zwischen der Ober",
+      "director": "James Cameron",
+      "addedDate": "2026-12-18T22:14:33Z"
+    },
+    {
       "title": "Ace Ventura: Pet Detective",
       "store_id": null,
       "year": 1994,
@@ -206,7 +215,7 @@
       "store_id": null,
       "year": 1999,
       "genre": "Drama",
-      "description": "Kevin Spacey plays Lester Burnham, a man in his mid-40s going through an intense midlife crisis; he'",
+      "description": "Kevin Spacey plays Lester Burnham, a man in his mid-40s going through an intense midlife crisis;",
       "director": "Sam Mendes",
       "addedDate": "2020-10-06T15:25:13Z"
     },
@@ -326,6 +335,15 @@
       "description": "Nach einer beispiellosen Reise, die vor zehn Jahren begann und das gesamte Marvel Filmuniversum umspannt, bringt Marvels Avengers: Infinity War den ultimativen und tödlichsten Showdown aller Zeiten auf die Leinwand. Die Avengers und ihre verbündeten Super",
       "director": "Anthony Russo & Joe Russo",
       "addedDate": "2018-08-24T06:08:22Z"
+    },
+    {
+      "title": "Backrooms (Extended Version)",
+      "store_id": null,
+      "year": 2026,
+      "genre": "Horror",
+      "description": "Clark, der Besitzer eines heruntergekommenen Möbelgeschäfts, entdeckt im Keller seines Ladens eine unsichtbare Tür. Bald ist er wie besessen davon, das Geheimnis dahinter zu lüften, und vertraut sich seiner Psychologin Dr. Mary Kline an. Als sie ihm dorth",
+      "director": "Kane Parsons",
+      "addedDate": "2026-12-19T22:40:05Z"
     },
     {
       "title": "Bad Boys",
@@ -1561,6 +1579,15 @@
       "addedDate": "2022-09-12T05:42:45Z"
     },
     {
+      "title": "Lost Highway",
+      "store_id": null,
+      "year": 1997,
+      "genre": "Drama",
+      "description": "Variationen der psychogenen Fugue.",
+      "director": "David Lynch",
+      "addedDate": "2026-12-18T22:17:23Z"
+    },
+    {
       "title": "Léon, der Profi (Director's Cut)",
       "store_id": null,
       "year": 1995,
@@ -2171,6 +2198,15 @@
       "description": "Lisa Reisert (Rachel McAdams) is a young woman with more than her share of anxieties about flying.",
       "director": "Wes Craven",
       "addedDate": "2017-04-19T10:13:44Z"
+    },
+    {
+      "title": "Requiem for a Dream",
+      "store_id": null,
+      "year": 2000,
+      "genre": "Drama",
+      "description": "Darren Aronofsky directs Oscar® winners Jared Leto, Jennifer Connelly, Marlon Wayans, and Ellen",
+      "director": "Darren Aronofsky",
+      "addedDate": "2026-12-18T22:15:45Z"
     },
     {
       "title": "Robocop",
@@ -3287,6 +3323,15 @@
       "description": "In Thor – The Dark Kingdom werden die Abenteuer des sagenhaften Donnergottes Thor weitererzählt. In diesem Film muss er die Erde und alle neun Welten vor einem düsteren Gegner schützen, der älter als das Universum ist. Nach den Ereignissen von Thor und Ma",
       "director": "Alan Taylor",
       "addedDate": "2018-08-24T06:11:15Z"
+    },
+    {
+      "title": "Titanic",
+      "store_id": null,
+      "year": 1998,
+      "genre": "Drama",
+      "description": "Wir beobachten das Leben der Reisenden auf dem zum Untergang verurteilten Luxus-Passagierschiff Titanic vor und während ihres tragischen Unfalls im Atlantischen Ozean.",
+      "director": "James Cameron",
+      "addedDate": "2026-12-18T22:17:53Z"
     },
     {
       "title": "Tomb Raider - Lara Croft",
