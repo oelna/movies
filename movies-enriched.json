@@ -1,9 +1,9 @@
 {
   "source": "apple_tv_and_tmdb",
-  "source_generated_at": "2026-12-30T11:30:51Z",
+  "source_generated_at": "2026-12-31T11:30:45Z",
   "language": "de-DE",
-  "count": 398,
-  "matched_count": 397,
+  "count": 399,
+  "matched_count": 398,
   "review_count": 1,
   "movies": [
     {
@@ -15103,6 +15103,79 @@
       ],
       "poster_url": "https://image.tmdb.org/t/p/w500/hE8f0jzayDPJjF647OkvC1H3aUp.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg"
+    },
+    {
+      "title": "Obsession",
+      "store_id": null,
+      "year": 2026,
+      "genre": "Horror",
+      "description": "Als der hoffnungslose Romantiker Bear einen magischen Gegenstand nutzt, damit sein Crush endlich Gefühle für ihn entwickelt, muss er feststellen, dass manche Wünsche einen finsteren, unheimlichen Tribut fordern.",
+      "director": "Curry Barker",
+      "addedDate": "2026-12-30T08:10:46Z",
+      "source_key": "72f6d0cc1686b5a9817e",
+      "library_year": 2026,
+      "tmdb_id": 1339713,
+      "tmdb_url": "https://www.themoviedb.org/movie/1339713",
+      "tmdb_checked_at": "2026-12-31T11:30:55Z",
+      "match": {
+        "status": "matched",
+        "method": "title_year_director",
+        "override_id": null
+      },
+      "original_title": "Obsession",
+      "release_date": "2026-05-13",
+      "runtime_minutes": 109,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "directors": [
+        "Curry Barker"
+      ],
+      "cast": [
+        {
+          "name": "Michael Johnston",
+          "character": "Bear"
+        },
+        {
+          "name": "Inde Navarrette",
+          "character": "Nikki"
+        },
+        {
+          "name": "Cooper Tomlinson",
+          "character": "Ian"
+        },
+        {
+          "name": "Megan Lawless",
+          "character": "Sarah"
+        },
+        {
+          "name": "Andy Richter",
+          "character": "Carter"
+        },
+        {
+          "name": "Haley Fitzgerald",
+          "character": "Viola"
+        },
+        {
+          "name": "Darin Toonder",
+          "character": "Harry"
+        },
+        {
+          "name": "Anthony Pavone",
+          "character": "Reggie"
+        },
+        {
+          "name": "Justice",
+          "character": "Joe"
+        },
+        {
+          "name": "Anthony Casabianca",
+          "character": "Chris"
+        }
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/1bAhSRf3BVOCI9zNzTLrsJA1LAq.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg"
     },
     {
       "title": "Ocean's Eleven (2001)",
