@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T11:30:51Z",
+  "generated_at": "2026-12-31T11:30:45Z",
   "source": "applescript",
-  "count": 398,
+  "count": 399,
   "movies": [
     {
       "title": "10 Cloverfield Lane",
@@ -1865,6 +1865,15 @@
       "description": "Jack Harper (Cruise) is one of the last few drone repairmen stationed on Earth. Part of a massive",
       "director": "Joseph Kosinski",
       "addedDate": "2017-10-02T07:05:56Z"
+    },
+    {
+      "title": "Obsession",
+      "store_id": null,
+      "year": 2026,
+      "genre": "Horror",
+      "description": "After breaking the mysterious \"One Wish Willow\" to win his crush’s heart, a hopeless romantic finds",
+      "director": "Curry Barker",
+      "addedDate": "2026-12-30T08:10:46Z"
     },
     {
       "title": "Ocean's Eleven (2001)",
